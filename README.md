@@ -1,25 +1,39 @@
-# FRANK-S-BIG-FIX-PACKAGE
-The mod everyone needs, but the mod no one asked for.
-MOD NOT RELEASED YET — DO NOT DOWNLOAD
+Why making this mod ?
 
-This is a mod/fix for the game Dead Rising 2: Off the Record.
 
-The official release by Capcom is known to be barely playable, with many issues. This mod aims to fix some of them and add a few enhancements.
+Cuz the game wasnt loved enough by capcom and as too much issue on pc.
+and personaly even the other mod fix and the only one until now wasnt enough to fix the game.
+so i decided to make one myself, for me but also for all the DR2OTR fans that want to play the game without any issue left.
 
--WHAT IT FIXES AND ADDS:
+MADE, TESTED AND USED WITH THE STEAM VERSION OF THE GAME, IT WILL NOT WORK WITH CRACKED VERSION BUT WILL WORK WITH CD RETAIL VERSION
 
-Frame rate fix (targets a full 60 FPS experience without drops; unlimited FPS planned for the future)
-Controller compatibility (adds support for DualSense and Xbox Series controllers; Switch Pro Controller coming soon)
-Frank’s Big Menu (an in-game menu that lets the player use tweaks such as cheats or free cam. It can also be used to modify the game, but can break it if abused)
-Fixes frame drops in certain areas and when more than 12 enemies are present
+DESCRIPTION:
 
--WHAT I’M GOING TO ADD IN THE FUTURE:
 
-More controller compatibility (Joy-Cons 1/2 and Pro Controller 1/2)
-Enhanced frame unlocker (target 120/144 FPS, then 200, then unlimited)
-Borderless windowed option (this will be the hardest one to implement, but nothing is impossible)
-Enemy HP bars (for speedrunners)
-In-game enhanced speedrun timer
+FRANK'S BIG FIX PACKAGE brings a few fix and enchanced experience in world.
+unfortunately the mod is not definitive and may still have issue that will be fixed in the future with new add-ons and more goofy stuff hehe.
+just to bring back the Goofy adventure of Frank West on pc enchanced before Capcom make any remake (if they do one day..)
+the mod needs the "Off the record patch" for it to work (some issue with "Off the record patch" are fixed with my mod as well, like the long loading screen)
+Here all the features so far in the mod fix (1.0):
+
+F*CK FRAMES DROPS (fix some issue where the game would drops some framse in some area or when 20+ enemies are in the pov of the player)
+CRASH LOG AND OPEN SOURCE STUFF (the mod add 2 log files, the mod one and the crash one so dev can fix it or you can send it to me so i can try to fix it globaly and everything is avalable to everyone in the mod, full open source.)
+MOD MENU (God mode, ghost mode, infinit ammo/durability, infinit survivor hp, infinit PP and money.)
+CONTROLLER COMPATIBILITY (for Dualsens and xbox series controllers)
+
+
+FUTURE PATCH WILL ADD:
+
+
+More controller compatibility (Joy-con 1/2 and pro controller 1/2)
+More cheats 
+Speedrun Timer/mode
+MP3 Player.
+
+Important Note: Read the README.txt file before to install the mod. first launch might make the first loading screen take a bit of time (looking script to hook). Please report any issue in comment
+
+Made with help of Claude (help with code error) and Credit to  Lazy Duchess for the "Off the record patch" , all credits to capcom and thier lazzy workers for old games.
+
 
 -IDEAS I WANT TO PUT IN FUTURE VERSIONS (BUT MIGHT NOT BE ADDED):
 
