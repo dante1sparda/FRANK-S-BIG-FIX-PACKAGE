@@ -1,3 +1,7 @@
+Before to start this mod require another mod:
+https://www.nexusmods.com/deadrising2offtherecord/mods/37
+
+
 Why making this mod ?
 
 
